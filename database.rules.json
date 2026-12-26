@@ -5,7 +5,7 @@
     "rooms": {
       "$room": {
         ".read": "auth != null && data.child('expires').val() > now",
-        ".write": "auth != null && ((!data.exists() && newData.child('host').val() === auth.uid && newData.child('expires').val() > now && newData.child('expires').val() <= now + 21660000 && $room.matches(/^[A-Z2-9]{8}$/)) || (data.child('host').val() === auth.uid && data.child('expires').val() > now && (!newData.exists() || (newData.child('host').val() === auth.uid && newData.child('expires').val() === data.child('expires').val()))))",
+        ".write": "auth != null && (((!data.exists() || data.child('expires').val() <= now) && newData.child('host').val() === auth.uid && newData.child('expires').val() > now && newData.child('expires').val() <= now + 21660000 && $room.matches(/^(madrid|paris|londres|roma|bruselas|berlin|lisboa|amsterdam|viena|praga|atenas|budapest|copenhague|estocolmo|dublin|nueva-york|los-angeles|san-francisco|washington|mexico|buenos-aires|rio|habana|cairo|estambul|tokio|pekin|singapur|dubai|sidney)$/)) || (data.child('host').val() === auth.uid && data.child('expires').val() > now && (!newData.exists() || (newData.child('host').val() === auth.uid && newData.child('expires').val() === data.child('expires').val()))))",
         "players": {
           "$uid": {
             ".write": false,
@@ -27,7 +27,7 @@
               ".write": "auth != null && auth.uid === $uid && !data.exists() && newData.exists() && root.child('rooms').child($room).child('players').child($uid).exists() && root.child('rooms').child($room).child('expires').val() > now && root.child('rooms').child($room).child('round').child('id').val() === $round && root.child('rooms').child($room).child('round').child('phase').val() === 'open' && root.child('rooms').child($room).child('round').child('deadline').val() >= now",
               ".validate": "newData.hasChildren(['choice','at'])",
               "choice": {
-                ".validate": "newData.isNumber() && (newData.val() === 0 || newData.val() === 1 || newData.val() === 2 || newData.val() === 3 || newData.val() === 4)"
+                ".validate": "newData.isNumber() && (newData.val() === 0 || newData.val() === 1 || newData.val() === 2 || newData.val() === 3)"
               },
               "at": {
                 ".validate": "newData.isNumber() && newData.val() === now"
