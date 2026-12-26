@@ -1,0 +1,1 @@
+A 3.2: sustituir index.html, engine.js, online.html, online.js, online-launch.js, sw.js; añadir chronology.js y chronology.css. Publicar database.rules.json en Firebase. Crear sala nueva. Pruebas de navegador y Firebase pendientes.
