@@ -1,1 +1,4 @@
-Subir archivos web a GitHub, excepto database.rules.json e INSTALACION.txt. Publicar database.rules.json en Firebase. Crear sala nueva. El tono prueba salida local, no garantiza autoplay YouTube. Confirmar sonido tras admisión. B conserva controles de voz existentes.
+Music Time Beta A 3.1 completa (incluye A 3.0.10).
+Subir los archivos web a la rama main de GitHub, conservando cities/.
+Publicar database.rules.json en Firebase Realtime Database > Rules.
+No es necesario instalar versiones intermedias. Crear una sala nueva y recargar la web.
