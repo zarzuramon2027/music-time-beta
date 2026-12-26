@@ -1,0 +1,2 @@
+export function score(choice,correct,near,elapsed,limit,decreasing){return Math.round((choice===correct?100:choice===near?20:0)*(decreasing?1-.5*Math.min(1,Math.max(0,elapsed)/limit):1));}
+export function intervals(y){const w=y>=2000?2:5;const a=y-Math.floor(w/2);const p=[[a,a+w-1],[a-w,a-1],[a+w*2,a+w*3-1],[a-w*4,a-w*3-1]];const tagged=p.map((v,i)=>({v,i}));for(let i=3;i>0;i--){let j=Math.floor(Math.random()*(i+1));[tagged[i],tagged[j]]=[tagged[j],tagged[i]];}return {options:tagged.map(x=>x.v),correct:tagged.findIndex(x=>x.i===0),near:tagged.findIndex(x=>x.i===1)};}

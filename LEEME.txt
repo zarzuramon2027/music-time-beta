@@ -1,0 +1,4 @@
+Music Time 3.0 Beta
+Subir los archivos a la raíz del nuevo repositorio music-time-beta. Activar GitHub Pages desde main /root.
+Para multijugador: crear proyecto Firebase, registrar aplicación web, activar Authentication anónima, crear Realtime Database, revisar y publicar database.rules.json en Firebase, autorizar zarzuramon2027.github.io y completar firebase-config.js con la configuración web. No incluir credenciales administrativas.
+Beta pendiente de pruebas reales y validación de reglas. Conservar el repositorio estable sin cambios.
