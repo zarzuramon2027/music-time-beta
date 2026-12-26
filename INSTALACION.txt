@@ -1,1 +1,1 @@
-Subir todos los archivos excepto database.rules.json e INSTALACION.txt a GitHub main. Pegar database.rules.json en Firebase Realtime Database > Rules y publicar. Cerrar salas antiguas y crear una nueva. Compensación fija de 2 segundos para remotos. Pruebas reales pendientes.
+Subir archivos web a GitHub, excepto database.rules.json e INSTALACION.txt. Publicar database.rules.json en Firebase. Crear sala nueva. El tono prueba salida local, no garantiza autoplay YouTube. Confirmar sonido tras admisión. B conserva controles de voz existentes.
