@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;b.classList.add('busy');setTimeout(()=>b.classList.remove('busy'),450);},true);

@@ -1,0 +1,1 @@
+Subir todos los archivos excepto database.rules.json e INSTALACION.txt a GitHub main. Pegar database.rules.json en Firebase Realtime Database > Rules y publicar. Cerrar salas antiguas y crear una nueva. Compensación fija de 2 segundos para remotos. Pruebas reales pendientes.
